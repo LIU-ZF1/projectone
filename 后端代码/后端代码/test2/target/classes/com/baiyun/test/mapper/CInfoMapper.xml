@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.baiyun.test.mapper.CInfoMapper">
+    <!--修改班级信息-->
+    <update id="updateById">
+        update classinfo
+        <set>
+            <if test="classId!=null and classId!= ''">class_id=#{classId},</if>
+            <if test="classname!=null">classname=#{classname},</if>
+            <if test="classremark!=null">classremark=#{classremark},</if>
+            <if test="classstatus!=null">classstatus=#{classstatus}</if>
+
+        </set>
+        where classId=#{class_id}
+    </update>
+
+</mapper>

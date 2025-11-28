@@ -1,0 +1,2 @@
+"use strict";(self["webpackChunkvue_app"]=self["webpackChunkvue_app"]||[]).push([[487],{4487:function(u,n,e){e.r(n),e.d(n,{default:function(){return s}});var l=function(){var u=this,n=u._self._c;return n("div",[u._v("wangj")])},t=[],r=e(1001),a={},p=(0,r.Z)(a,l,t,!1,null,null,null),s=p.exports}}]);
+//# sourceMappingURL=487.a4a4ed98.js.map

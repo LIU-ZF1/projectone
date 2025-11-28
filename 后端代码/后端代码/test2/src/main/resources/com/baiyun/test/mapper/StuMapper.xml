@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.baiyun.test.mapper.StuMapper">
+    <!--2.4批量删除学生信息-->
+    <delete id="deleteStuBatch">
+        delete
+        from stuinfo
+        where id in
+        <foreach collection="ids" item="id" separator="," open="(" close=")">
+            #{id}
+        </foreach>
+    </delete>
+    <!--2.6修改学生信息-->
+    <update id="update">
+        update stuinfo
+        <set>
+            <if test="stuId != null">stu_id = #{stuId},</if>
+            <if test="name != null">name = #{name},</if>
+            <if test="classinfoid != null">classinfoid = #{classinfoid},</if>
+            <if test="ip != null">ip = #{ip},</if>
+            <if test="port != null">port = #{port},</if>
+            <if test="linkstatus != null">linkstatus = #{linkstatus},</if>
+            <if test="pictureurl != null">pictureurl = #{pictureurl}</if>
+        </set>
+        where id = #{id}
+    </update>
+
+
+
+
+</mapper>
